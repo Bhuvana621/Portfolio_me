@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bhuvana | Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to right, #a1c4fd, #c2e9fb);
+      color: #333;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background-color: #fdf6f0;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+      font-family: 'Lucida Handwriting', cursive;
+      color: #3b82f6;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #3b82f6;
+      font-weight: 500;
+      transition: color 0.3s;
+      cursor: pointer;
+    }
+
+    nav a:hover {
+      color: #1e40af;
+    }
+
+    section {
+      display: none;
+      padding: 80px 50px;
+      animation: fadeIn 0.5s ease;
+      min-height: 80vh;
+    }
+
+    section h2 {
+      font-size: 36px;
+      margin-bottom: 20px;
+      color: #1e3a8a;
+    }
+
+    section p, section li {
+      font-size: 18px;
+      line-height: 1.6;
+      color: #374151;
+    }
+
+    #home {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .text-content {
+      flex: 1;
+      animation: fadeInLeft 1.5s ease;
+    }
+
+    .text-content h1 {
+      font-size: 55px;
+      color: #1e3a8a;
+      font-family: 'Lucida Handwriting', cursive;
+    }
+
+    .text-content p {
+      margin: 20px 0;
+      font-size: 14px;
+      color: #374151;
+    }
+
+    .text-content button {
+      padding: 10px 25px;
+      font-size: 16px;
+      color: white;
+      background-color: #2563eb;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+
+    .text-content button:hover {
+      transform: scale(1.05);
+    }
+
+    .image-container {
+      flex: 1;
+      display: flex;
+      object-fit: cover;
+      justify-content: center;
+      align-items: center;
+      animation: fadeInRight 1.5s ease;
+    }
+
+    .image-container img {
+      width: 300px;
+      height: 300px;
+      border-radius: 50%;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+      background-color: white;
+      padding: 10px;
+    }
+
+    .card-style {
+      background: #ffffffcc;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      max-width: 800px;
+      margin: auto;
+      animation: fadeIn 1s ease;
+    
+    }
+
+    ul {
+      list-style-type: disc;
+      padding-left: 20px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      padding: 0.75rem;
+      border: 1px solid #ccc;
+      text-align: left;
+    }
+
+    th {
+      background-color: #3b82f6;
+      color: white;
+    }
+
+    @keyframes fadeInLeft {
+      from { opacity: 0; transform: translateX(-50px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    @keyframes fadeInRight {
+      from { opacity: 0; transform: translateX(50px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @media (max-width: 768px) {
+      #home {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+      }
+
+      .text-content h1 {
+        font-size: 36px;
+      }
+
+      .image-container img {
+        width: 80%;
+        height: auto;
+      }
+    }
+  </style>
+</head>
+<body onload="showSection('home')">
+  <header>
+    <div class="logo">Bhuvana</div>
+    <nav>
+      <a onclick="showSection('home')">Home</a>
+      <a onclick="showSection('about')">About</a>
+      <a onclick="showSection('education')">Education</a>
+      <a onclick="showSection('projects')">Projects</a>
+      <a onclick="showSection('certificates')">Certificates</a>
+      <a onclick="showSection('contact')">Contact</a>
+    </nav>
+  </header>
+
+  <section id="home">
+    <div class="text-content">
+      <h1>Welcome!</h1>
+      <p>I’m Bhuvana, a passionate B.Tech student specializing in Computer Science and Engineering with a focus on Artificial Intelligence and Machine Learning (CSE-AIML).Dive into my portfolio to learn more.</p>
+      
+    </div>
+    <div class="image-container">
+      <img src="image2.jpg" alt="Profile" />
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="card-style">
+      <h2>About Me</h2>
+      <p>I am a B.Tech student in Computer Science and Engineering with a specialization in Artificial Intelligence and Machine Learning. I am curious, driven, and enthusiastic about solving real-world problems with AI.</p>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="card-style">
+      <h2>Education</h2>
+      <p><strong>B.Tech in Computer Science and Engineering - AI & ML</strong></p><br>
+    <table>
+        <tr>
+          <th>Qualification</th>
+          <th>Institution</th>
+          <th>Year</th>
+          <th>CGPA/Percentage</th>
+        </tr>
+        <tr>
+          <td>10th</td>
+          <td>Sri Chaitanya</td>
+          <td>2021</td>
+          <td>98%</td>
+        </tr>
+        <tr>
+          <td>Intermediate</td>
+          <td>Vignan</td>
+          <td>2023</td>
+          <td>95.1%</td>
+        </tr>
+        <tr>
+          <td>B.Tech</td>
+          <td>VVIT</td>
+          <td>2023-present</td>
+          <td>8.577</td>
+        </tr>
+      </table>
+    </div>
+
+  </section>
+
+  <section id="projects">
+    <div class="card-style">
+      <h2>Projects</h2>
+      <ul>
+        <li><a href="https://github.com/Bhuvana621/AI-Virtual-Mouse">🔗AI Virtual Mouse using Hand gestures.</a></li>
+        <li>Relief Route: Travel with Confidence, Find with Assurance</li>
+        <li>Personal Portfolio</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="certificates">
+    <div class="card-style">
+      <h2>Certificates</h2>
+      <ul>
+        <li>Goolge Cloud Skill Boost: <a href="E:\L4G certificate.pdf">Generative AI - 2024</a></li>
+        <li>Codetantra: <a href="E:\Codetantra certificate.pdf">Python - 2024</a></li>
+      </ul>
+    </div>
+  </section>
+
+<section id="contact" style="min-height: 50vh;">
+  <div class="card-style">
+    <h2>Contact</h2>
+    <p><strong>Email:</strong> <a href="mailto:bhuvana0129@gmail.com">bhuvana0129@gmail.com</a></p>
+    <p><strong>LinkedIn:</strong><a href="https://www.linkedin.com/in/bhuvana-panguluri-a193a034a/" target="_blank">View Profile</a></p>
+    <p><strong>GitHub:</strong> <a href="https://github.com/Bhuvana621" target="_blank">View Profile</a></p>
+
+  </div>
+  <footer style="margin-top: 30px; padding: 15px; text-align: center; color: #6b7280; font-size: 14px;">
+    © 2025 Bhuvana Panguluri. All rights reserved.
+  </footer>
+</section>
+
+
+  <script>
+    function showSection(sectionId) {
+      const sections = document.querySelectorAll('section');
+      sections.forEach(section => section.style.display = 'none');
+      const target = document.getElementById(sectionId);
+      target.style.display = sectionId === 'home' ? 'flex' : 'block';
+    }
+  </script>
+</body>
+</html>
